@@ -74,7 +74,7 @@ aws-sdk-s3 = { version = "1", optional = true }
 aws-types = { version = "1", optional = true }
 
 # Cache
-lru = "0.12"
+lru = "0.18"
 
 # Development dependencies
 [dev-dependencies]
