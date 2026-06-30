@@ -171,7 +171,7 @@ bot-full = [
 ]
 benchmark = [
     "langchain>=1.0.0",
-    "langchain-core>=1.0.0",
+    "langchain-core>=1.4.8",
     "langchain-openai>=1.0.0",
     "tiktoken>=0.5.0",
     "datasets>=2.0.0",
